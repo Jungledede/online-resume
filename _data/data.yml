@@ -114,6 +114,11 @@ experience:
         + Diagnostic protocol OBD II, UDS, cyber security
         + RestBus simulation
 
+        Test bench commissioning:
+        + Validation (FAT & SAT) with MSA type 1, 2 and 3, along side with CP/Cpk and Cg/Cgk
+        + Collaboration with Quality Team 
+
+
     - company: Valeo
       link: 
       tags: Full-time
@@ -149,7 +154,7 @@ experience:
       link: https://www.linkedin.com/company/johnson-controls
       tags: Full-time
       date: 2012.10 - 2014.04
-      role: Trainee
+      role: Test Technician
       location: La Ferté-Bernard (72) - France
       description: |
         + Process testing technician for APU.
