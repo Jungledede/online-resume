@@ -42,15 +42,13 @@ profile:
   order: 1
   title: Profile
   description: |
-    I am looking for new experiences involving system integration, testing and analysis. Traceability, Factory 4.0 and MES are topics that interest me as well.
-    NVH is a discipline I discover during the last 8 years. I find it interesting to see how it is perceived as black magic when it can show lot of mechanical and electrical behavior of the DUT, of the structure. It is a subject that I like to popularize.   
-    
-    I have experience in test bench design and support worldwide, as well as in software development and electrical engineering, and I have gained basic mechanical analysis skills. 
-    My drive comes from trying to find the best standard and flexible way to build an architecture. 
-    
-    Ideally, I would like to live in an area close to the mountains where I can enjoy hiking and mountain biking in the summer and skiing in the winter, and where the beautiful landscapes change every day.
+    I am a testing and instrumentation engineer with over 10 years in test bench design, commissioning and worldwide support, from alternators to 800V electric powertrains. 
+    I worked with C, C# and TestStand. Now my daily driver is LabVIEW, including Real-Time and FPGA targets. I also handle FAT and SAT commissioning, with MSA and capability studies (Cp/Cpk, Cg/Cgk). 
+    Traceability, Factory 4.0 and MES are topics I care about. So is NVH: often seen as black magic, it actually reveals a lot about the mechanical and electrical behavior of a machine. I like explaining it in simple terms.
 
-    I started to learn Polish online since 2025. I am motivated to learn this language because I want to live in Poland in the future, I am currently around A1 level.
+    I have worked in an international environment, including on-site commissioning in Poland (Czechowice-Dziedzice), which also feeds my professional network there. I am currently learning Polish (A1), as I plan to live in Poland.
+
+    Outside work, you will find me hiking, mountain biking or skiing in the mountains.
 
 experience:
   show: true
